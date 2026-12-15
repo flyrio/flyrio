@@ -2,7 +2,7 @@
 
 独立开发者 / 游戏技术工具与 Windows 效率工具作者，长期在 GitHub 维护开源脚本、游戏插件汉化与跨平台自动化工具。
 
-> ⚡ **已正式入驻爱发电（官方唯一主页）**：https://ifdian.net/a/shiyuvi （镜像域名：https://afdian.com/a/shiyuvi）
+> ⚡ **已正式入驻爱发电（官方唯一主页）**：https://ifdian.net/a/shiyuvi （镜像域名：https://afdian.com/a/shiyuvi ）
 > 🛠 **个人工具门户与定制入口**：https://ff14.shiyuvi.space/studio/
 
 ---
